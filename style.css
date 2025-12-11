@@ -1,0 +1,72 @@
+	*{
+		margin:0;
+		padding: 0;
+		box-sizing: border-box;
+		font-family: sans-serif;
+	}
+
+	.container{
+			display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		height: 100vh;
+		background-color: wheat;
+	
+	}
+
+	.input{
+		margin: 20px;
+	}
+
+	input{
+		padding: 10px 20px;
+		border: none;
+		box-shadow: 2px 3px 2px 3px gray;
+		border-radius: 7px;
+		outline: none;
+	}
+
+	.UserInput{
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		box-shadow: 3px 4px 3px 3px gray;
+		padding: 15px 30px;
+		border-radius: 5px;
+		background-color: rgb(255, 255, 255);
+		animation: topAndDown 3s ease-in-out infinite;
+	}
+
+	@keyframes topAndDown {
+		0%{
+			transform: translateY(-20px);
+		}
+		100%{
+			transform: translateY(0);
+		}
+	}
+
+	button{
+		padding: 10px 25px;
+		border: none;
+		background-color: blue;
+		color: #fff;
+		border-radius: 5px;
+		cursor: pointer;
+		transition: all .2s ease-in-out;
+		font-size: 18px;
+	}
+
+	button:active{
+		background-color: red;
+		transform: translateY(-2px);
+	}
+
+
+	#myP{
+		font-size: 18px;
+		margin: 20px;
+		font-family: Verdana, Geneva, sans-serif;
+	}
